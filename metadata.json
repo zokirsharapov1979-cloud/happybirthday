@@ -1,0 +1,6 @@
+{
+  "name": "A Card For You",
+  "description": "An interactive pink Happy Birthday keepsake card and letter for an international friend, from Doniyor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
